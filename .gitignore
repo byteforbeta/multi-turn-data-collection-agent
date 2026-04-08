@@ -1,0 +1,8 @@
+# Virtual Environments
+env/
+.env
+
+# Python env Cache
+__pycache__/
+*.pyc
+chroma_db/
